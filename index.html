@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172b26">
+  <meta name="description" content="كتابك — مكتبة رقمية عربية لشراء الكتب الإلكترونية وقراءتها.">
+  <title>كتابك | مكتبتك الرقمية</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#" aria-label="كتابك - الرئيسية"><span class="brand-mark">ك</span><span>كتابك<small>KETABAK</small></span></a>
+  <nav class="desktop-nav" aria-label="التنقل الرئيسي">
+    <a href="#books">الكتب</a><a href="#categories">التصنيفات</a><a href="#about">عن المتجر</a>
+  </nav>
+  <div class="header-actions">
+    <button class="icon-btn" id="searchToggle" aria-label="فتح البحث">⌕</button>
+    <a class="cart-link" href="#books">تصفح الكتب <span>←</span></a>
+    <button class="menu-btn" id="menuToggle" aria-label="فتح القائمة">☰</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow"><span></span> مكتبتك الرقمية العربية</p>
+      <h1>اقرأ فكرة جديدة.<br><em>وافتح باباً جديداً.</em></h1>
+      <p class="hero-desc">كتب إلكترونية مختارة بعناية، تساعدك على التعلم والتطور واكتشاف أفكار تستحق وقتك.</p>
+      <div class="hero-actions"><a class="primary-btn" href="#books">اكتشف الكتب <span>←</span></a><a class="text-btn" href="#about">تعرف على كتابك</a></div>
+      <div class="hero-note"><span class="note-icon">✓</span> شراء رقمي · وصول سهل · قراءة في أي وقت</div>
+    </div>
+    <div class="hero-art" aria-label="أغلفة كتب رقمية تجريبية">
+      <div class="orb orb-one"></div><div class="orb orb-two"></div>
+      <div class="book book-back"><span>دليل عملي<br>لحياة أكثر<br>اتزاناً</span><small>KETABAK EDITIONS</small></div>
+      <div class="book book-front"><span class="cover-kicker">مساحة للنمو</span><strong>خطوة<br>إلى<br>الأفضل</strong><small>كتاب إلكتروني</small><b>ك</b></div>
+      <div class="floating-tag">معرفة تستحق القراءة <span>✦</span></div>
+    </div>
+  </section>
+
+  <section class="trust-strip">
+    <div><b>كتب رقمية</b><span>PDF و EPUB حسب توفر الكتاب</span></div>
+    <div><b>تجربة بسيطة</b><span>اختر كتابك وأكمل الشراء</span></div>
+    <div><b>محتوى عربي</b><span>مصمم للقارئ العربي</span></div>
+  </section>
+
+  <section class="section" id="books">
+    <div class="section-heading">
+      <div><p class="eyebrow">اختيارات كتابك</p><h2>كتب تستحق مكاناً في مكتبتك</h2><p>ابدأ بكتاب واحد، وربما تجد فيه فكرة تغيّر الكثير.</p></div>
+      <div class="search-wrap" id="searchWrap"><input id="searchInput" type="search" placeholder="ابحث عن كتاب أو موضوع..." aria-label="ابحث عن كتاب"><span>⌕</span></div>
+    </div>
+    <div class="filters" id="filters" aria-label="تصفية الكتب">
+      <button class="filter active" data-filter="all">كل الكتب</button>
+      <button class="filter" data-filter="family">الأسرة والحياة</button>
+      <button class="filter" data-filter="growth">تطوير الذات</button>
+      <button class="filter" data-filter="business">العمل والمال</button>
+    </div>
+    <div class="book-grid" id="bookGrid"></div>
+    <div class="empty-state" id="emptyState" hidden>لا توجد كتب تطابق بحثك حالياً.</div>
+  </section>
+
+  <section class="feature-banner">
+    <div><p class="eyebrow">اقرأ بطريقتك</p><h2>مكتبتك معك أينما ذهبت.</h2><p>حمّل كتابك بعد إتمام الشراء، واقرأه على هاتفك أو جهازك اللوحي أو الكمبيوتر.</p></div>
+    <div class="format-icons"><span>PDF</span><span>EPUB</span><b>ك</b></div>
+  </section>
+
+  <section class="section categories" id="categories">
+    <div class="section-heading"><div><p class="eyebrow">تصفح حسب اهتمامك</p><h2>مساحات مختلفة للمعرفة</h2></div></div>
+    <div class="category-grid">
+      <button class="category-card" data-category="family"><span>♡</span><b>الأسرة والحياة</b><small>علاقات، أمومة، وتربية</small></button>
+      <button class="category-card" data-category="growth"><span>✳</span><b>تطوير الذات</b><small>عادات، مهارات، وإلهام</small></button>
+      <button class="category-card" data-category="business"><span>↗</span><b>العمل والمال</b><small>أفكار ومشروعات وإدارة</small></button>
+    </div>
+  </section>
+
+  <section class="about" id="about"><div class="about-mark">ك</div><div><p class="eyebrow">أهلاً بك في كتابك</p><h2>المعرفة الجيدة<br>تبدأ باختيار جيد.</h2><p>كتابك متجر عربي للكتب الرقمية. نعمل على تقديم إصدارات واضحة ومفيدة، بتجربة شراء وقراءة سهلة.</p></div></section>
+</main>
+
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">ك</span><span>كتابك<small>KETABAK</small></span></a><p>© <span id="year"></span> كتابك. جميع الحقوق محفوظة.</p><div><a href="mailto:hello@example.com" id="contactLink">تواصل معنا</a><a href="policies.html">سياسات المتجر</a></div></footer>
+<script src="books.js"></script><script src="app.js"></script>
+</body></html>
